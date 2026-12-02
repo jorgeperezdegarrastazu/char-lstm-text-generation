@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seq_length": 100,
+    "stride": 3,
+    "embed": 32,
+    "hidden": 256,
+    "batch": 128,
+    "epochs": 10,
+    "seed": 0
+  },
+  "n_chars": 148574,
+  "n_vocab": 46,
+  "n_patterns": 49492,
+  "parameters": 310254,
+  "history": [
+    2.5046,
+    2.0227,
+    1.8312,
+    1.7024,
+    1.6042,
+    1.5213,
+    1.4571,
+    1.3923,
+    1.3318,
+    1.2776
+  ],
+  "best_loss": 1.2776,
+  "seed_text": "abbit,\nwith a trumpet in one hand, and a scroll of parchment in the\nother.  in the very middle of th",
+  "samples": {
+    "greedy": {
+      "repetition": 0.776,
+      "text": "e white rabbit with the both her was a don't thing she was not a little stime the mouse was a don't thing she was not a little stime the mouse was a don't thing she was not a little stime the mouse was a don't thing she was not a little stime the mouse was a don't thing she was not a little stime the mouse was a don't thing she was not a little stime the mouse was a don't thing she was not a littl"
+    },
+    "T=0.2": {
+      "repetition": 0.052,
+      "text": "e white rabbit with the both was a trembed her happen in a little began the gryphon her last in the mouse, who was not a little get of her had been the bout that it was the set of the white rabbit when it was a little stime the both her hand off the both on her last in a little began in the was a don't began and was not the dormouse was a don't thing the duchess was a growl as she was not her hand"
+    },
+    "T=0.5": {
+      "repetition": 0.0,
+      "text": "e pool, and the dormouse of the white rabbit was all the duchess:  `while so real.\n\n  `why, the knywhen the mome old, and she had been in a little paies.'\n\n  `i'm a while be the strimes of her\nmack time the dide,\n\n                                                                          *                                                                                    the mock turtle she was a m"
+    },
+    "T=0.8": {
+      "repetition": 0.0,
+      "text": "e tured as he thate with an onf as she head deart get to with ver\nsonchise ly thing\nas she cat hil:  he thought thing puzzle\nto they remebbed as she\nhave do up,' said the marce with the other tried\nbis.\n\n                                      *            *             *        \nwell white elbous of bout whoth her\nmuch last, she was plaie, if i don't  heard her are of her looked a pitse, tight us a"
+    },
+    "T=1.0": {
+      "repetition": 0.0,
+      "text": "ire; and is\nno oush time-bo.\n\n    what i'd\nfound share one,' he betane out of she were bome on!  she kin a how do\nsay thing\nwill chapper off with the ckes--)\n\n      ders wors undersagain, and will be much\nsove alice ens high:)\n\n  you one op, the causle off the hatter when the grypleps, iffittle gatting at the count done't\"\nranis,' said alice, becould ta dose.  i don't pane of this gat, you,\nsombon"
+    },
+    "T=1.5": {
+      "repetition": 0.0,
+      "text": "e pwepy\nro,' if the grophall\npesponled a frood;\"y shrisheas tool at ele, `oron themfish by her,' whster vory knew conlad\na`leythout kay.  `one its\nveet\npewirs were,\n    were.\n\n  `thens\niech is!'\n\n  audlentes vein!\n\nt-br ih, saids took the\nremaking good\nof_sinly rouf it what\nsresion.'\n\n  `whatwinging-lize got ap at\"remoit.  und spokeit] flilk?'\nw she fat\nhimeled.  it the'd\nvlizacal\nin micl, well,''"
+    },
+    "top-k=5": {
+      "repetition": 0.0,
+      "text": "is to thing\nand\nwhen she got of the both tell a some was not.\n\n  alice ded left them were there was gent they would neaking, being intard taming hirm with the while be off was glon for\nhouse is on my the woold of a little\nbus was going.  i'm a las get in the march hare was a grow.\n\n  at that what is the was not a little woll bas as shaired,' so the dralle in her lowise, as when had be that will to"
+    }
+  }
+}
